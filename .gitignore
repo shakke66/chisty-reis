@@ -1,0 +1,11 @@
+# внутренние рабочие материалы (дизайн-сырьё)
+docs/
+
+# артефакты инструментов
+.playwright-mcp/
+.claude/
+.superpowers/
+
+# системный мусор
+Thumbs.db
+.DS_Store
